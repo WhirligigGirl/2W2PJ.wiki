@@ -48,3 +48,4 @@ The worlds featured here are not necessarily 'canon,' for example, two of them a
 * SLIPPIST-1e "Echo" (Seven Worlds of SLIPPIST-1, by Luna Gregoria)
 * Sani-Ori (by Cloverdove)
 * Ocan (by Caps Lock)
+* Limnus (Magnificent Destination by Wolf-Rayet)
