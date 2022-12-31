@@ -16,7 +16,7 @@
 ***Gemini* by Techo** (and edited with permission to include city lights by Luna). This is a depiction of a rocket leaving Armstrong orbit. What's fun is that Techo added the same crew as in *Splash Down Hard*, so I urged him to add sepratrons to the capsule.
 
 ![armstrong](https://user-images.githubusercontent.com/9667986/210151470-51ac9349-2c77-4cd1-accd-82f8fe955b94.png)
-***Armstrong* by Techo**. Depicts a total eclipse of Pyri by Armstrong as seen from either Weegletoss or Naharosmank. (Both of Armstrong's moons are pictured as small detail)
+***Armstrong* by Techo**. Depicts the moments before a total eclipse of Pyri by Armstrong as seen from either Weegletoss or Naharosmank. (Both of Armstrong's moons are pictured as small detail)
 
 ![JanetFarWars](https://user-images.githubusercontent.com/9667986/210151585-e14048e0-db99-4acd-81d2-ff9d3cc7c497.png)
 ***Still from Far Wars* by Interplanet Janet**. Depicts a scene from Star Wars episode IV A New Hope, as if it were taking place on Armstrong.
